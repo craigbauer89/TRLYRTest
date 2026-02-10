@@ -1,0 +1,19 @@
+≈# Maven build output
+target/
+
+# Eclipse IDE files
+.project
+.classpath
+.settings/
+
+# IntelliJ IDE files
+.idea/
+*.iml
+
+# macOS junk
+.DS_Store
+
+*.class
+
+
+

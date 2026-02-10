@@ -33,6 +33,8 @@ import com.truelayer.java.payments.entities.providerselection.ProviderSelection;
 public class App {
     public App() throws IOException {
     }
+    
+    //changed mac private key and mac kid
 
     public static void main(String[] args) throws ExecutionException, InterruptedException, IOException {
         SpringApplication.run(App.class, args);
@@ -48,8 +50,8 @@ public class App {
                             .clientSecret("14606d09-8e5f-4201-af29-70e848c11b06").build())
             .signingOptions(
                     SigningOptions.builder()
-                            .keyId("f34fecf5-95d6-4f0e-9aa7-d910345eb12d")
-                            .privateKey(Files.readAllBytes(Path.of("C:\\Users\\craig\\ec512-private-key.pem")))
+                            .keyId("efc25f91-9ff6-44e8-ab52-85e66fab8937")
+                            .privateKey(Files.readAllBytes(Path.of("/Users/craigbauer/ecc-keys/ec512-private-key.pem")))
                             .build())
             .build();
 
